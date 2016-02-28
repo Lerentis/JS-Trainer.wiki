@@ -4,9 +4,11 @@
 
 <br>
 
-The second part of the Application is a Docker-Container with the name js_trainer_phpbb. Thsi Container will hold the phpBB Forum with an apache2 php5 configuration as base. PhpBB runs reportedly better with apache2 so we will not use nginx here. If you want to use another Webserver, feel free, It should work as well. The communication to the other Docker containers will be able via docker link. The container can easily be build and deployed by calling the included script in:
+The second part of the Application is a Docker-Container with the name js_trainer_phpbb. This Container will hold the phpBB Forum with an apache2 php5 configuration as base. PhpBB runs reportedly better with apache2 so we will not use nginx here. If you want to use another Webserver, feel free, It should work as well. The communication to the other Docker containers will be able via docker link. The container can easily be build and deployed by calling the included script in:
 
 * [GIT ROOT]/docker/docker-phpbb/build_and_run.sh
+
+Before you do this you should download PHPBB in the newsest version from [here](https://www.phpbb.com/downloads/) and extract it to a new folder in [GIT ROOT].
 
 The script contains the following rules:
 
