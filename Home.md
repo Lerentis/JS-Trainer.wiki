@@ -12,12 +12,12 @@ Dependencies:
 
 # Summary
 
-* [Introduction](Home.md)
-* [Reverse Proxy](js_trainer_reverse_proxy.md)
-* [MySQL Docker Container](js_trainer_mysql.md)
-* [phpBB3 Docker Container](js_trainer_phpbb.md)
-* [Nginx Docker Container](js-trainer_nginx.md)
-* [Sessionmanagement](sessionmanagement.md)
-* [Database](database.md)
-* [Live Editor](liveeditor.md)
-* [Troubleshooting](troubleshooting.md)
+* [Introduction](Home)
+* [Reverse Proxy](js_trainer_reverse_proxy)
+* [MySQL Docker Container](js_trainer_mysql)
+* [phpBB3 Docker Container](js_trainer_phpbb)
+* [Nginx Docker Container](js-trainer_nginx)
+* [Sessionmanagement](sessionmanagement)
+* [Database](database)
+* [Live Editor](liveeditor)
+* [Troubleshooting](troubleshooting)
